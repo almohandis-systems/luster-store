@@ -27338,7 +27338,7 @@ class LusterApp {
               <span style="font-size:15px; color:var(--text-muted); font-weight:800;">السعر عند الطلب</span>
             ` : `
               ${product.price} ${currency}
-              ${product.originalPrice ? `<span style="font-size:14px; color:var(--text-muted); text-decoration:line-through; margin-right:8px;">${product.originalPrice} ${currency}</span>` : ''}
+              ${(Number(String(product.originalPrice).replace(/[^\d.]/g,'')) > Number(String(product.price).replace(/[^\d.]/g,''))) && product.originalPrice ? `<span style="font-size:14px; color:var(--text-muted); text-decoration:line-through; margin-right:8px;">${product.originalPrice} ${currency}</span>` : ''}
             `}
           </div>
           <p style="font-size:13px; color:var(--text-secondary); line-height:1.6; margin-bottom:12px;">
