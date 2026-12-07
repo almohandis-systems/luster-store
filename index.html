@@ -27189,7 +27189,7 @@ class LusterApp {
                 <span class="product-price" style="font-size:13px; color:var(--text-muted); font-weight:800;">السعر عند الطلب</span>
               ` : `
                 <span class="product-price">${prod.price} ${currency}</span>
-                ${prod.originalPrice ? `<span class="product-price-old">${prod.originalPrice} ${currency}</span>` : ''}
+                ${(Number(String(prod.originalPrice).replace(/[^\d.]/g,'')) > Number(String(prod.price).replace(/[^\d.]/g,''))) && prod.originalPrice ? `<span class="product-price-old">${prod.originalPrice} ${currency}</span>` : ''}
               `}
             </div>
             ${(!prod.hidePrice && state.paymentSettings?.partialPayment?.enabled) ? `
