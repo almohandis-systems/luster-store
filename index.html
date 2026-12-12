@@ -29168,13 +29168,14 @@ if (typeof window !== 'undefined') {
     if (!footer) return;
     const state = stateObj || (window.lusterApp?.store?.getState()) || {};
     const social = state.socialLinks || {
-      facebook: 'https://www.facebook.com/',
+      facebook: 'https://www.facebook.com/people/Almohandis-Systems/61596747905083/',
       tiktok: 'https://www.tiktok.com/',
       instagram: 'https://www.instagram.com/',
       whatsapp: '01099251781',
       youtube: ''
     };
 
+    if (!social.facebook || /^https?:\/\/(www\.)?facebook\.com\/?$/i.test(social.facebook)) social.facebook = 'https://www.facebook.com/people/Almohandis-Systems/61596747905083/';
     let socialBox = document.getElementById('luster-social-media-bar');
     if (!socialBox) {
       socialBox = document.createElement('div');
