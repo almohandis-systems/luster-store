@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUSTER — Luxury through Motion</title>
+<style>html,body{margin:0;height:100%;background:#0B0B10;color:#D4AF37;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center}</style>
+</head>
+<body>
+<div id="s">جارٍ تحميل متجر LUSTER…</div>
+<script>
+(function(){
+  var u='https://raw.githubusercontent.com/almohandis-systems/luster-store/4c8954a614bb8697a5163a08d079383eae9ba4eb/index.html';
+  fetch(u,{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+    document.open();document.write(t);document.close();
+  }).catch(function(e){
+    document.getElementById('s').textContent='تعذر تحميل المتجر. حدّث الصفحة.';
+  });
+})();
+</script>
+</body>
+</html>
